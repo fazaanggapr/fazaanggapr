@@ -16,6 +16,14 @@ Halo semuanya, Saya **Faza Angga Pramuditio**, kalian bisa panggil saya Faza. Se
 ![Vue.js](https://img.shields.io/badge/Vue%20js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHPMyAdmin](https://img.shields.io/badge/phpmyadmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=whit)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ## 🚀 Projects
 - ### [Landing Page Nusa Mandiri Youth Choir](https://www.nmyc.my.id/)
@@ -26,6 +34,7 @@ Halo semuanya, Saya **Faza Angga Pramuditio**, kalian bisa panggil saya Faza. Se
   **Aplikasi manajemen penitipan anak** yang membantu pengelolaan data anak, pemantauan kehadiran, serta komunikasi antara orang tua dan pengasuh.
   
 ## 🎮 Hobbies / Games
+- Ngonten
 - Coding  
 - Mobile Legends
 - Roblox 
